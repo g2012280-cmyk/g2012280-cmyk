@@ -1,4 +1,4 @@
-## Hi, I'm Shikun
+## Hi, I'm Yang
 
 MSc Business Analytics @ BI Norwegian Business School (2026)  
 BBA @ Renmin University of China · AWS Certified Solutions Architect · Previously @ CPM Analytics, Oslo
